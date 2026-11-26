@@ -45,7 +45,7 @@ Dự đoán ở mục 1 đúng trên tập A. So với cấu hình gốc, riêng
 
 ## 4. Tập B
 
-Cấu hình đã chọn tạo 294 hộp trên 12 frame thuộc 4 sequence, gồm 224 Car, 63 Cyclist và 7 Pedestrian. Theo yêu cầu của học viên, trợ lý AI đã đối chiếu các hộp với ảnh camera và LiDAR, chỉnh nhãn rồi lưu vào Job 46 trên CVAT local. Bản xuất sau khi lưu có 135 hộp trên đủ 12 frame, gồm 116 Car, 13 Cyclist, 4 Truck, 1 Bus và 1 Pedestrian. Bản này còn chờ học viên kiểm trực tiếp từng hộp theo yêu cầu của README.
+Cấu hình đã chọn tạo 294 hộp trên 12 frame thuộc 4 sequence, gồm 224 Car, 63 Cyclist và 7 Pedestrian. Theo yêu cầu của học viên, trợ lý AI đã đối chiếu các hộp với ảnh camera và LiDAR, chỉnh nhãn rồi lưu vào Job 46 trên CVAT local. Bản xuất sau khi lưu có 135 hộp trên đủ 12 frame, gồm 116 Car, 13 Cyclist, 4 Truck, 1 Bus và 1 Pedestrian. Tôi đã trực tiếp kiểm lại toàn bộ 135 hộp trên cả 12 frame của tập B trong CVAT local.
 
 | Xóa | Thêm | Sửa | Chi phí |
 |---:|---:|---:|---:|
